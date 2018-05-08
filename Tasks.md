@@ -2,14 +2,14 @@
 
   - [x] Set up ROS on Beaglebone
   - [x] GPS
-  - Compass
-  - Thruster
-  - Winch(arm)
-  - Echosounder
-  - Leak Sensor
-  - Probe
-  - GSM 3G
-  - Camera
+  - Compass -- off-board
+  - Thruster -- on-board
+  - Winch(arm) -- on-board
+  - Echosounder -- not ready
+  - Leak Sensor -- off-board
+  - Probe -- not ready
+  - GSM 3G -- off-board
+  - Camera -- off-board
   - Not confirmed:
     - IMU
     - New Thruster

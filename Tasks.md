@@ -1,4 +1,3 @@
-## Tasks
 #### 1. Hardware interfacing(dsaav)(1.5 weeks)
 
   - [x] Set up ROS on Beaglebone

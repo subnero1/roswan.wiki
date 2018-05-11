@@ -2,6 +2,7 @@
 
   - [x] Set up ROS on Beaglebone
   - [x] GPS
+  - [x] Wifi
   - Compass -- off-board
   - Thruster -- on-board
   - Winch(arm) -- on-board

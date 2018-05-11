@@ -9,7 +9,7 @@
   - Echosounder -- not ready
   - Leak Sensor -- off-board
   - Probe -- not ready
-  - GSM 3G -- off-board
+  - [x] GSM 3G -- off-board
   - Camera -- off-board
   - Not confirmed:
     - IMU

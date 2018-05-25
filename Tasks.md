@@ -3,8 +3,8 @@
   - [x] Set up ROS on Beaglebone
   - [x] GPS
   - [x] Wifi
-  - Compass -- off-board
-  - Thruster -- on-board
+  - [x] Compass -- off-board
+  - [x] Thruster -- on-board
   - Winch(arm) -- on-board
   - Echosounder -- not ready
   - Leak Sensor -- off-board
@@ -16,7 +16,7 @@
     - New Thruster
 
 #### 2. Low-level controller & Testing(dsaav)(2 weeks)
-  - yaw, pitch row controller
+  - [x] yaw, pitch row controller
   - arm controller
   - motion simulator
 
